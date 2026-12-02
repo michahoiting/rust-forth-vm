@@ -109,7 +109,7 @@ jobs:
         with:
           fetch-depth: 1
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: perf
           path: ${{ runner.temp }}/perf
@@ -162,7 +162,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: perf
           path: ${{ runner.temp }}/perf
